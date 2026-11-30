@@ -37,9 +37,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-10-02 18:59:34 +0300",
-      "hash" : "17e925db6b33352338f0b94099f3dd1d65e30554",
-      "title" : "fix[codegen]: complex tuple wrap abi decode (#5286)"
+      "date" : "2026-11-30 15:30:36 +0000",
+      "hash" : "9de95bde20c2ed77a00afe092c998f9c5f8b89df",
+      "title" : "fix[venom]: check log topic count in check_venom (#5406)"
     }
   },
   "type" : "branch",
