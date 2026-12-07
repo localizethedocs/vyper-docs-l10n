@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Vyper latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-15 14:04+0000\n"
+"POT-Creation-Date: 2026-12-07 21:27+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -201,9 +201,9 @@ msgstr ""
 
 #: ../../../interfaces.rst:91
 msgid ""
-"Vyper includes common built-in interfaces such as `IERC20 <https://eips."
-"ethereum.org/EIPS/eip-20>`_ and `IERC721 <https://eips.ethereum.org/EIPS/"
-"eip-721>`_. These are imported from ``ethereum.ercs``:"
+"Vyper includes common built-in interfaces such as `IERC20 <https://"
+"eips.ethereum.org/EIPS/eip-20>`_ and `IERC721 <https://eips.ethereum.org/"
+"EIPS/eip-721>`_. These are imported from ``ethereum.ercs``:"
 msgstr ""
 
 #: ../../../interfaces.rst:93
@@ -239,12 +239,12 @@ msgstr ""
 
 #: ../../../interfaces.rst:113
 msgid ""
-"This imports the defined interface from the vyper file at ``an_interface."
-"vyi`` (or ``an_interface.json`` if using ABI json interface type) and "
-"ensures your current contract implements all the necessary external "
-"functions. If any interface functions are not included in the contract, it "
-"will fail to compile. This is especially useful when developing contracts "
-"around well-defined standards such as ERC20."
+"This imports the defined interface from the vyper file at "
+"``an_interface.vyi`` (or ``an_interface.json`` if using ABI json interface "
+"type) and ensures your current contract implements all the necessary "
+"external functions. If any interface functions are not included in the "
+"contract, it will fail to compile. This is especially useful when developing "
+"contracts around well-defined standards such as ERC20."
 msgstr ""
 
 #: ../../../interfaces.rst:115
@@ -330,7 +330,7 @@ msgid ""
 "of the length-bounded types: ``Bytes[...]``, ``DynArray[uint256, ...]``, or "
 "``String[...]``. The wildcard is only valid inside interface declarations "
 "and only for these types; static arrays (e.g. ``uint256[5]``) still require "
-"a concrete length."
+"a concrete length. Struct members cannot use the wildcard."
 msgstr ""
 
 #: ../../../interfaces.rst:160
