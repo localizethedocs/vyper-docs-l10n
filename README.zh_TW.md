@@ -69,7 +69,7 @@
 
 <p></p>
 
-The goal of this project is to translate The Vyper Documentation into multiple languages. 翻譯是在 Crowdin 平臺上進行貢獻，然後會自動與 GitHub 儲存庫進行同步，並且可以在 GitHub Pages 上進行預覽。
+該專案的目標是將《Vyper 文件》翻譯為多種語言。翻譯是在 Crowdin 平臺上進行貢獻，然後會自動與 GitHub 儲存庫進行同步，並且可以在 GitHub Pages 上進行預覽。
 
 > [!NOTE]
 > The translation is <strong>unofficial</strong> and <strong>community-driven</strong>. If you find any inaccuracies, always refer to the <a href="https://docs.vyperlang.org/">official documentation</a> or the <a href="https://github.com/vyperlang/vyper">source repository</a> of the upstream project for the most reliable information.
@@ -422,7 +422,7 @@ This project is currently maintained by:
 <ul>
   <li>在 GitHub 或其他鏡像儲存庫上收藏這個專案。</li>
   <li>Submit issues on <a href="https://github.com/localizethedocs/vyper-docs-l10n/issues">GitHub</a> if you found any bug.</li>
-  <li>Submit pull requests on <a href="https://github.com/localizethedocs/vyper-docs-l10n/pulls">GitHub</a> if you know how to fix the bug.</li>
+  <li>如果您知道如何修正臭蟲，請在 <a href="https://github.com/localizethedocs/vyper-docs-l10n/pulls">GitHub</a> 上提交拉取請求。</li>
   <li>Contribute your translations on <a href="https://localizethedocs.crowdin.com/vyper-docs-l10n">Crowdin</a>.</li>
   <li>如果您喜歡這種在地化專案，請考慮成為<a href="#financial-sponsors">贊助者</a>。</li>
 </ul>
