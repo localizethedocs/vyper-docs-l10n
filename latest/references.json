@@ -37,9 +37,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-10-02 18:59:34 +0300",
-      "hash" : "17e925db6b33352338f0b94099f3dd1d65e30554",
-      "title" : "fix[codegen]: complex tuple wrap abi decode (#5286)"
+      "date" : "2026-12-14 12:43:27 +0000",
+      "hash" : "ac0ee204f667e8107450d386f7e60bd8390b85af",
+      "title" : "fix[lang]: add static bounds check to extract32 (#5382)"
     }
   },
   "type" : "branch",
