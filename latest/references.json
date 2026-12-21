@@ -37,9 +37,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-10-02 18:59:34 +0300",
-      "hash" : "17e925db6b33352338f0b94099f3dd1d65e30554",
-      "title" : "fix[codegen]: complex tuple wrap abi decode (#5286)"
+      "date" : "2026-12-21 10:59:19 +0000",
+      "hash" : "c9a6d156ca52cd8c2d80a7020f9348c8649b03a1",
+      "title" : "fix[venom]: snapshot phi live-in in single use expansion (#5516)"
     }
   },
   "type" : "branch",
